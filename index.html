@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>StopWatch</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="watch">
+            <div class="outer-circle">
+                <div class="inner-circle">
+                    <span class="text minute">0</span>
+                    <span class="text sep">:</span>
+                    <span class="text sec">00</span>
+                    <span class="text sep">:</span>
+                    <span class="text msec">00</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="button-wrapper">
+            <button class="button reset hidden">Reset</button>
+            <button class="button play">play</button>
+            <button class="button lap hidden">Lap</button>
+        </div>
+
+        <ul class="laps"></ul>
+        <button class="lap-clear-button hidden">Clear All</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
